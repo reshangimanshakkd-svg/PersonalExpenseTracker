@@ -17,7 +17,7 @@ import {
   updateExpense,
   deleteExpense,
   getFilteredTotal
-} from '../db/database';
+} from '.../db/database';
 
 const CATEGORIES = ['Food', 'Transport', 'Bills', 'Other'];
 const FILTER_OPTIONS = ['All', ...CATEGORIES];

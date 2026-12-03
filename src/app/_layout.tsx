@@ -1,5 +1,15 @@
-import { Stack } from "expo-router";
+
+import { Stack } from 'expo-router';
+import { SQLiteProvider } from 'expo-sqlite';
+import { initDatabase } from '../db/database';
 
 export default function RootLayout() {
-  return <Stack />;
+  return (
+    <SQLiteProvider
+      databaseName="expenses.db"
+      onInit={initDatabase}
+    >
+      <Stack screenOptions={{ headerShown: false }} />
+    </SQLiteProvider>
+  );
 }
