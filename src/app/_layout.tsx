@@ -1,7 +1,7 @@
 
 import { Stack } from 'expo-router';
 import { SQLiteProvider } from 'expo-sqlite';
-import { initDatabase } from '../db/database';
+import { initDatabase } from '../../db/database';
 
 export default function RootLayout() {
   return (
